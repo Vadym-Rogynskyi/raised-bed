@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raised Bed</title>
+<meta name="description" content="Plan a vegetable garden square by square, with spacing, good and bad neighbors, sowing dates and what you will actually harvest.">
+<meta property="og:title" content="Raised Bed">
+<meta property="og:description" content="Plan a vegetable garden square by square, with spacing, good and bad neighbors, sowing dates and what you will actually harvest.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/raised-bed/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/raised-bed/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2F7D32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Raised Bed</h1><div class="o"><label>Bed size<select id="sz"><option>4 × 4</option><option selected>4 × 6</option><option>4 × 8</option><option>3 × 3</option><option>4 × 10</option></select></label><label>Last spring frost<input type="date" id="fr"></label><label>&nbsp;<button id="ex" style="background:var(--gr);color:#fff;border-radius:14px;padding:10px 16px;font-weight:800">Plant it for me</button></label></div></header>
+<main><nav class="pk" id="pk" aria-label="Seeds"></nav><div class="bed" id="b"></div><aside><section><h2>Neighbors</h2><ul id="nb"></ul></section><section><h2>Your harvest</h2><ul id="hv"></ul></section></aside></main><section class="cal"><h2>When to do what</h2><p class="key"><i style="background:#8fc7f2;margin-left:0"></i>Start indoors<i style="background:#6fb74a"></i>Sow or plant out<i style="background:#ffb52e"></i>Harvest</p><svg id="c" role="img" aria-label="Sowing calendar"></svg></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
